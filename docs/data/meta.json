@@ -2,10 +2,10 @@
   "mode": "live",
   "fixture": null,
   "first_poll_at": "2026-10-27T01:51:09Z",
-  "last_poll_at": "2026-11-28T16:45:53Z",
+  "last_poll_at": "2026-11-29T01:09:23Z",
   "ok": true,
   "auth_expired": false,
-  "duration_s": 16.19,
+  "duration_s": 16.25,
   "endpoints": {
     "vehicleOrders": "ok",
     "order": "ok",
@@ -19,9 +19,9 @@
     "order.note": "schema rejected ['consumerStatuses', 'garageEstimatedInvitedToSelfConfigureDate', 'garageInitialAgreementSignedAt', 'garageLeaseStatus']; retried without them",
     "transactionStatus": "t2d: transactionStatus: HTTP 503; gateway: transactionStatus: Error in GraphQL validation; Error in GraphQL validation"
   },
-  "fields_watched": 206,
-  "changes_this_poll": 0,
-  "alertable_this_poll": 0,
+  "fields_watched": 256,
+  "changes_this_poll": 62,
+  "alertable_this_poll": 62,
   "noise_this_poll": 0,
   "rung": 8,
   "next": [
